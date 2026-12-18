@@ -5,6 +5,8 @@
 ## 在线试玩
 https://ycnjyzdwvyw1.doubao.link/app/app_17m6yrtxgq0
 
+> 建议使用桌面浏览器（16:9）游玩；本仓库 `index.html` 为内嵌镜像入口。
+
 ## 操作
 - 空格 / Enter / S / 点击「关门」按钮：关门下降
 - 点击开始按钮：开局
@@ -16,11 +18,15 @@ https://ycnjyzdwvyw1.doubao.link/app/app_17m6yrtxgq0
 - 「0 号伪人」远看和住户一模一样，靠近 2 米多内才现形
 - 共 19 位住户、11 种伪人异常，楼层与出没对象每局随机
 
+## 仓库结构
+- `index.html`：内嵌镜像入口（指向在线试玩版）
+- `SOURCE.md`：源码结构、独立打包目录与各平台提交说明
+
 ## 技术
 - 原生 HTML5 Canvas + 原生 JS，无框架无构建
-- 单文件 `index.html`，图片/音效托管于素材库
+- 独立打包版：`index.html` + `assets/`（42 个图片/音效），零外部请求
 - 桌面浏览器（16:9）运行最佳
 
-## 发布到游戏平台
-- itch.io：可直接上传单 HTML，或打包 zip（index.html + assets/ 相对路径素材）
-- Poki / GamePix / CrazyGames：需将素材改为相对路径打包、接入平台 SDK 并通过审核
+## 平台提交说明
+- itch.io：上传独立打包 zip（index.html + assets/ 相对路径素材）
+- Poki / GamePix / CrazyGames：相对路径素材已满足；还需接入平台 SDK（ready/广告/上报）并通过审核
